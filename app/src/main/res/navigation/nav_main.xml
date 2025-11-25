@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.voragun.yailektwoproject.fragments.HomeFragment"
+        android:label="หน้าหลัก"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/addproductFragment"
+        android:name="com.voragun.yailektwoproject.fragments.addproductFragment"
+        android:label="การจัดการผลิตภัณฑ์"
+        tools:layout="@layout/fragment_addproduct" />
+    <fragment
+        android:id="@+id/sellFragment"
+        android:name="com.voragun.yailektwoproject.fragments.sellFragment"
+        android:label="สรุปการขาย"
+        tools:layout="@layout/fragment_sell" />
+
+
+</navigation>
